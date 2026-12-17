@@ -1,0 +1,86 @@
+{
+  "dungeon": {
+    "id": "XmasDungeon",
+    "displayName": "Masmorra de Natal 2026"
+  },
+  "identificationRules": {
+    "primary": "Animal",
+    "secondary": "AttackType",
+    "warning": "Model.Name pode ser um UID aleatório da instância. Os identificadores FX informados são preservados como referências do catálogo, não como Model.Name confirmado."
+  },
+  "mobs": [
+    {
+      "id": "bauble_frog",
+      "displayName": "Sapo de enfeite",
+      "dexIdentifier": "BaubleFrogFX_Flop",
+      "animal": "Bauble Frog",
+      "attackType": "BaubleFrog",
+      "tier": "Small",
+      "room": 2,
+      "isBoss": false
+    },
+    {
+      "id": "wreath_cobra",
+      "displayName": "Grinalda de Cobra",
+      "dexIdentifier": "WreathCobraFX_Snap",
+      "animal": "Wreath Cobra",
+      "attackType": "WreathCobra",
+      "tier": "Med",
+      "room": 2,
+      "isBoss": false
+    },
+    {
+      "id": "chimney_golem",
+      "displayName": "Golem da Chaminé",
+      "dexIdentifier": "CGolemFX_Hammer",
+      "animal": "Chimney Golem",
+      "attackType": "ChimneyGolem",
+      "tier": "Boss",
+      "room": 3,
+      "isBoss": true,
+      "bossAttribute": "_XdBoss"
+    },
+    {
+      "id": "gingerbread_turtle",
+      "displayName": "Tartaruga de pão de gengibre",
+      "dexIdentifier": "_GTurtleFX_Sfx",
+      "animal": "Gingerbread Turtle",
+      "attackType": "GingerbreadTurtle",
+      "tier": "Large",
+      "room": 4,
+      "isBoss": false
+    },
+    {
+      "id": "yule_mammoth",
+      "displayName": "Mamute de Yule",
+      "dexIdentifier": "YuleMammothFX_Arrive",
+      "animal": "Yule Mammoth",
+      "attackType": "YuleMammoth",
+      "tier": "Boss",
+      "room": 5,
+      "isBoss": true,
+      "bossAttribute": "_XdBoss"
+    },
+    {
+      "id": "peppermint_croc",
+      "displayName": "Crocodilo de hortelã-pimenta",
+      "dexIdentifier": "_PCrocFX_Sfx",
+      "animal": "Peppermint Croc",
+      "attackType": "PeppermintCroc",
+      "tier": "Large",
+      "room": 6,
+      "isBoss": false
+    },
+    {
+      "id": "nutcracker_king",
+      "displayName": "Rei Quebra-nozes",
+      "dexIdentifier": "NutcrackerKingFX_Land",
+      "animal": "Nutcracker King",
+      "attackType": "NutcrackerKing",
+      "tier": "Boss",
+      "room": 7,
+      "isBoss": true,
+      "bossAttribute": "_XdBoss"
+    }
+  ]
+}
